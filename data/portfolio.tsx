@@ -170,6 +170,7 @@ export const projectCategories = [
   "Restaurant POS",
   "Finance",
   "E-Commerce",
+  "Website",
   "Portfolio",
   "Task Management",
 ];
@@ -249,6 +250,41 @@ export const projects: Project[] = [
         "Mobile UI",
         "Company product development",
         "Play Store release",
+      ],
+    },
+  },
+  {
+    title: "Doorwin Automatic Doors",
+    category: "Website",
+    description:
+      "A business website built as a freelance project for Doorwin Automatic Doors Trading LLC, Dubai, presenting their automatic door maintenance, repair, and AMC services.",
+    image: "/images/doorwin.jpeg",
+    techStack: ["WordPress", "Elementor Pro", "Responsive Design", "SEO", "WhatsApp Integration"],
+    features: [
+      "Service pages for overhead doors, roller shutters, high speed doors, and dock levellers",
+      "Book Today and contact call-to-actions",
+      "WhatsApp chat widget",
+      "Brands showcase and blog",
+    ],
+    links: {
+      demo: "https://doorwindoors.com/",
+      caseStudy: "#",
+    },
+    details: {
+      architecture:
+        "WordPress site built with Elementor Pro on the Hello Elementor theme, with dedicated pages for services, brands, blogs, about, and contact.",
+      challenges:
+        "Turning a technical B2B service offering into a clear, trustworthy site that drives enquiries from Dubai businesses and property managers.",
+      solutions:
+        "Designed a conversion-focused homepage with services, a 4-step process, testimonials, stats, and prominent booking, phone, and WhatsApp contact points.",
+      performance:
+        "Focused on responsive layouts across devices, optimized images, and a content structure that supports local search visibility.",
+      contributions: [
+        "Freelance client delivery",
+        "Website design",
+        "WordPress & Elementor development",
+        "Content structure",
+        "Launch and deployment",
       ],
     },
   },
