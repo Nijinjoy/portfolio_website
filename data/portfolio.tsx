@@ -259,7 +259,7 @@ export const projects: Project[] = [
     description:
       "A business website built as a freelance project for Doorwin Automatic Doors Trading LLC, Dubai, presenting their automatic door maintenance, repair, and AMC services.",
     image: "/images/doorwin.jpeg",
-    techStack: ["WordPress", "Elementor Pro", "Responsive Design", "SEO", "WhatsApp Integration"],
+    techStack: ["Next.js", "React.js", "Responsive Design", "SEO", "WhatsApp Integration"],
     features: [
       "Service pages for overhead doors, roller shutters, high speed doors, and dock levellers",
       "Book Today and contact call-to-actions",
@@ -272,7 +272,7 @@ export const projects: Project[] = [
     },
     details: {
       architecture:
-        "WordPress site built with Elementor Pro on the Hello Elementor theme, with dedicated pages for services, brands, blogs, about, and contact.",
+        "Next.js site with reusable React components and dedicated pages for services, brands, blogs, about, and contact.",
       challenges:
         "Turning a technical B2B service offering into a clear, trustworthy site that drives enquiries from Dubai businesses and property managers.",
       solutions:
@@ -282,7 +282,7 @@ export const projects: Project[] = [
       contributions: [
         "Freelance client delivery",
         "Website design",
-        "WordPress & Elementor development",
+        "Next.js development",
         "Content structure",
         "Launch and deployment",
       ],
